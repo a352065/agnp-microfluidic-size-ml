@@ -1,0 +1,8 @@
+# Versions recorded in the Google Colab run of 2026-11-25 (results/hardware.json)
+# Python 3.13.18
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+# matplotlib==<COPY THE VERSION FROM THE requirements.txt DOWNLOADED FROM COLAB>
+# Replace this whole file with the requirements.txt that Colab generated (it has every version pinned).

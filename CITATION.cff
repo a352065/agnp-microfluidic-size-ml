@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Prediction of silver nanoparticle size from microfluidic synthesis conditions"
+authors:
+  - family-names: "Ayala Hernández"
+    given-names: "Luis Antonio"
+date-released: 2026-12-02
+license: MIT
+references:
+  - type: article
+    title: "Optimization of microfluidic synthesis of silver nanoparticles: A generic approach using machine learning"
+    authors:
+      - family-names: Nathanael
+        given-names: K.
+    journal: "Chemical Engineering Research and Design"
+    volume: 193
+    start: 65
+    end: 74
+    year: 2023
+    doi: "10.1016/j.cherd.2023.03.007"

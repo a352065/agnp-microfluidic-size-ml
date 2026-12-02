@@ -1,0 +1,20 @@
+{
+  "rows": 159,
+  "columns": 11,
+  "missing_per_column": {
+    "k1_nucleation": 0,
+    "k2_growth": 0,
+    "storage_T": 0,
+    "De_over_Re": 0,
+    "Re": 0,
+    "size_nm": 0
+  },
+  "exact_duplicate_rows": 0,
+  "n_conditions": 53,
+  "replicates_per_condition": {
+    "3": 53
+  },
+  "replicate_sd_median_nm": 0.8000033333263887,
+  "replicate_sd_max_nm": 2.484871291100071,
+  "invalid_target_values(<=0)": 0
+}
